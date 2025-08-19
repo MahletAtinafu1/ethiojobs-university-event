@@ -1,0 +1,14 @@
+"use client";
+
+import Link from "next/link";
+
+export default function AboutPage() {
+    return (
+        <div className="min-h-screen bg-white text-black">
+           <section className="bg-[#4BBC88] text white py-20 px-6 text-center">
+            <h1 ></h1>
+           </section>
+
+        </div>
+    )
+}

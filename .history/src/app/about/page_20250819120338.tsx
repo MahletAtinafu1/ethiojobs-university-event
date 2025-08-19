@@ -1,0 +1,35 @@
+"use client";
+
+import Link from "next/link";
+
+export default function AboutPage() {
+    return (
+        <div className="min-h-screen bg-white text-black">
+           <section className="bg-[#4BBC88] text white py-20 px-6 text-center">
+            <h1 className="text-4xl ms:text-5xl font-bold mb-4">
+                About Us
+            </h1>
+            <p className="max-w-2xl mx-auto text-lg opacity-90">
+                EthioJobs University Event is Dedicated to {" "}
+                <span className="font-semibols">connecting students across Ethiopia</span>{" "}
+                with the latest events,trainings, and university opportunities
+            </p>
+           </section>
+  
+        <section className="max-w-5xl mx-auto py-16 px-6 grid md:grid-cols-2 gap-10 item-center">
+            <img
+            src="/about-hero.png"
+            alt="students collaborating"
+            className="rounded-2xl shadow-lg"
+            />
+            <div>
+                <h2 className="text-2xl md:text-3x1 font-semibold text-gray-800">
+                Our Mission And Vision
+                </h2>
+                <p className
+           
+            </div>
+        </section>
+        </div>
+    )
+}
